@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class
 SumApplication {
-    static final Double PI = 3.14159;
+    static final Double PI = 3.1415;
 	public static void main(String[] args) {
 		SpringApplication.run(SumApplication.class, args);
 	}
