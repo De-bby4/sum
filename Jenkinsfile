@@ -49,6 +49,7 @@ pipeline {
                 mail to: 'chiamakadeborah019@gmail.com',
                     subject: "Completed Pipeline: ${currentBuild.fullDisplayName}",
                     body: "Your build completed, please check: ${env.BUILD_URL}"
+                    slackSend channel: "#build", message:"The pipeline ${currentBuild.fullDisplayName} is done"}"
             }
     }
 }
